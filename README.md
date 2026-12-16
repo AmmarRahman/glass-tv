@@ -2,6 +2,8 @@
 
 Inspired by the idea of a simpler, all-in-one package based on tvOS, **Glass TV** is a Liquid Glass custom launcher built for [Glasshouse](https://github.com/rorygallagher2024/glasshouse) on rooted LG webOS TVs.
 
+Built for Chromium 38+ compatibility, it is designed to support virtually all webOS versions (webOS 3.x and up).
+
 ![Glass TV Home Screen](preview.jpg)
 
 ## What's Inside
@@ -16,7 +18,8 @@ Inspired by the idea of a simpler, all-in-one package based on tvOS, **Glass TV*
 
 ## Performance & Lower-End TVs
 
-- Despite all the animations, it runs at a steady **50–60 FPS** using around **200 MB of RAM** on an **LG 55NANO816QA** (**webOS 7.6.0**).
+- Built to run across virtually all webOS versions (3.x and up, Chromium 38+ compatible).
+- Despite all the animations, it runs at a steady **50–60 FPS** using around **200 MB of RAM** on an **LG 55NANO816QA** (**webOS 7.6.0**, **1.2 GB RAM / 900 MB swap**).
 - Animations are adjustable (`Normal` / `Fast` / `Instant`), and heavier effects like **Dock Chromatic Glass** or **4K wallpapers** (switchable to **1080p**) can be toggled off for lower-end TVs.
 
 ## Screenshots
