@@ -4,23 +4,23 @@ Inspired by the idea of a simpler, all-in-one package based on tvOS, **Glass TV*
 
 Built for Chromium 38+ compatibility, it is designed to support virtually all webOS versions (webOS 3.x and up).
 
-![Glass TV Home Screen](preview.jpg)
+![Glass TV Home Screen](preview.png)
 
 ## What's Inside
 
-- **Liquid Glass & Tile Styles**: Switch between Glass Styles (`Liquid Glass`, `Crystal Clear`, `OLED Dark`, and more) and Tile Types (`Curated`, `Clear Glass`, `Theme Tint`, `Native`), with optional chromatic glass refraction on the dock.
+- **Liquid Glass & Tile Styles**: Switch between Glass Styles (`Liquid Glass`, `Crystal Clear`, `OLED Dark`, and more) and Tile Types (`Curated`, `Clear Glass`, `Theme Tint`, `Native`), fine-tune **Tile Transparency & Gloss** inside Appearance, and choose from 4 **Dock Chromatic Glass** tiers (`Ultra`, `High`, `Lite`, `Off`).
 - **App Groups**: Group similar apps together into one Home slot if you use several similar clients (e.g. Moonfin, Jellyfin, and Litefin) and switch between them with a hold.
 - **Flexible Hiding**: Remove tiles from just the Home page or from the entire launcher — the same per-surface hiding works for Home Assistant entities too.
-- **Scenic Mode**: Automatically lowers the dock, turns dock icons monochrome, and fades the UI into the wallpaper when idle.
-- **Control Center & Live Metrics**: Quick access to appearance, 11 bundled 1080p/4K wallpapers, nightly OLED options, Recents, and an optional live CPU/RAM/Temp/Network widget.
-- **Home Assistant Lights**: Control lights and scenes from a top drawer, an under-dock bar, or Home tiles, including brightness and color pickers.
+- **Scenic Mode**: Dedicated Control Center pop-out with customizable auto-enter delay, top bar & dock/tile opacity, element hiding (lights, tabs, date, clock, weather), animation speed, and scenic-only wallpaper cycling.
+- **Control Center & Live Metrics**: Quick access to Appearance, **16 bundled 1080p wallpapers** (fully self-contained, zero external wallpaper links), Night Mode Options (including Frame Mode), categorized System Settings, Recents, and an optional live CPU/RAM/Temp/Network widget.
+- **Home Assistant Lights**: Control lights and scenes from a top drawer, an under-dock bar, or Home tiles, including brightness dimming (`CH±`) and a color picker (`Hold OK`).
 - **Search & Customization**: Liquid Glass on-screen keyboard, relevance-ranked search across apps/inputs/channels, free tile reordering, and custom input/channel colors.
 
 ## Performance & Lower-End TVs
 
 - Built to run across virtually all webOS versions (3.x and up, Chromium 38+ compatible).
-- Despite all the animations, it runs at a steady **50–60 FPS** using around **200 MB of RAM** on an **LG 55NANO816QA** (**webOS 7.6.0**, **1.2 GB RAM / 900 MB swap**).
-- Animations are adjustable (`Normal` / `Fast` / `Instant`), and heavier effects like **Dock Chromatic Glass** or **4K wallpapers** (switchable to **1080p**) can be toggled off for lower-end TVs.
+- Runs smoothly at **50–60 FPS** on an **LG 55NANO816QA** (**webOS 7.6.0**, **1.2 GB RAM / 900 MB swap**).
+- Animations are adjustable (`Normal` / `Fast` / `Instant`), and **Dock Chromatic Glass** offers 4 performance tiers (`Ultra`, `High` default, `Lite`, `Off`) so you can tune visual richness vs. performance on lower-end TVs.
 
 ## Screenshots
 
@@ -60,15 +60,25 @@ Built for Chromium 38+ compatibility, it is designed to support virtually all we
 
 1. Open your TV's Glasshouse dashboard at `http://<TV_IP>:8080`.
 2. Go to **Home → Custom launcher**.
-3. Drag and drop `glass-tv-launcher.zip` (48 files, ~40.5 MB, pure HTML/ES5 JS/CSS), or install from a GitHub link / `.zip` URL under **Community launchers**.
+3. Drag and drop `glass-tv-launcher.zip` (`44` files, `~10.4 MB`, pure HTML/ES5 JS/CSS, 16 bundled 1080p wallpapers), or install from a GitHub link / `.zip` URL under **Community launchers**.
+
+## Home Assistant Setup
+
+Glass TV automatically displays the Home Assistant entities configured in **Glasshouse's Home Assistant Control Bar** — no separate Home Assistant URL or token setup is needed in the launcher:
+
+1. Open your TV's Glasshouse dashboard at `http://<TV_IP>:8080`.
+2. Configure your Home Assistant connection and add the lights, switches, scenes, or sensors you want to **Glasshouse's Home Assistant Control Bar**.
+3. They will automatically appear in Glass TV via `window.Glasshouse.ha.entities()`.
+4. In Glass TV's **Control Center → Lights Placement**, choose where you want them shown (**Top Left** drawer, **Top Right**, **Under-Dock** bar, **Home Tiles**, or **Off**). You can also hide or reorder individual entities right from the launcher.
 
 ## Remote Controls
 
 | Action | Button |
 | --- | --- |
 | Navigate | **D-Pad** or **Magic Remote Wheel** |
-| Open | **OK** |
-| Move / Options | **Hold OK** |
+| Open / Toggle | **OK** |
+| Move / Options / Light Color | **Hold OK** |
+| Dim Light / Adjust Temp | **CH±** |
 | Recents / Close | **Back (↵)** |
 | Control Center | **Blue** |
 | Home / Search / Inputs | **Red** / **Green** / **Yellow** |
