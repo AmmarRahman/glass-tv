@@ -13,8 +13,29 @@ Built for Chromium 38+ compatibility, it is designed to support virtually all we
 - **Flexible Hiding**: Remove tiles from just the Home page or from the entire launcher — the same per-surface hiding works for Home Assistant entities too.
 - **Scenic Mode**: Dedicated Control Center pop-out with customizable auto-enter delay, top bar & dock/tile opacity, element hiding (lights, tabs, date, clock, weather), animation speed, and scenic-only wallpaper cycling.
 - **Control Center & Live Metrics**: Quick access to Appearance, **16 bundled 1080p wallpapers** (fully self-contained, zero external wallpaper links), Night Mode Options (including Frame Mode), categorized System Settings, Recents, and an optional live CPU/RAM/Temp/Network widget.
+- **Header Status Media Bar** for Home Assistant `media_player` entities.
+- **Jellyfin Top Shelf**: Optional Home-tab Top Shelf with Next Up / Resume / Random suggestions, backdrop switching, and auto-advance timer.
 - **Home Assistant Lights**: Control lights and scenes from a top drawer, an under-dock bar, or Home tiles, including brightness dimming (`CH±`) and a color picker (`Hold OK`).
 - **Search & Customization**: Liquid Glass on-screen keyboard, relevance-ranked search across apps/inputs/channels, free tile reordering, and custom input/channel colors.
+
+## Additional Options
+
+### Status Media Bar — Album Cover Picture
+To display album cover art in the header **Status Media Bar**, create a Home Assistant template sensor with the following value template and add it to your Glasshouse Home Assistant bar:
+
+```jinja2
+{{ state_attr('media_player.YOUR-ENTITY', 'entity_picture') or '' }}
+```
+
+Then select that sensor under **Control Center → Widgets → Status Media Bar → Cover Sensor**.
+
+### Jellyfin Top Shelf
+- Enabling **Jellyfin Top Shelf** has a noticeable performance impact on lower-end TVs.
+- To use it, enter your **Jellyfin IP / URL** and **API Key** in the **Glasshouse Dashboard** settings.
+
+### Custom Wallpapers
+- Custom wallpapers can be uploaded via **URL** or **local file** directly through the **Glasshouse Dashboard** (`Home → Home customisation → Launcher settings`).
+- Once uploaded, select **Custom** in **Control Center → Appearance → Wallpapers** to apply it.
 
 ## Performance & Lower-End TVs
 
@@ -58,9 +79,15 @@ Built for Chromium 38+ compatibility, it is designed to support virtually all we
 
 ## Install
 
-1. Open your TV's Glasshouse dashboard at `http://<TV_IP>:8080`.
-2. Go to **Home → Custom launcher**.
-3. Drag and drop `glass-tv-launcher.zip` (`44` files, `~10.4 MB`, pure HTML/ES5 JS/CSS, 16 bundled 1080p wallpapers), or install from a GitHub link / `.zip` URL under **Community launchers**.
+### Option 1: Glasshouse Community Launchers (Recommended)
+1. Open the **Glasshouse Dashboard** on your TV or browser.
+2. Go to **Home → Home customisation → Community launchers**.
+3. Find **Glass TV** in the list and install/enable it directly.
+
+### Option 2: Manual Download & Upload
+1. Download `glass-tv-launcher.zip` from the latest [GitHub Release](../../releases/latest).
+2. Open the **Glasshouse Dashboard** → **Home → Home customisation**.
+3. Upload `glass-tv-launcher.zip` as a custom launcher and select **Glass TV**.
 
 ## Home Assistant Setup
 
