@@ -1,0 +1,305 @@
+{
+  "wallpaper": "assets/wallpapers/custom.jpg",
+  "settings": [
+    {
+      "key": "wallpaper",
+      "type": "select",
+      "label": "Wallpaper",
+      "help": "Choose from all 16 bundled 1080p wallpapers, OLED Midnight, Custom Upload, or Custom Direct Image.",
+      "options": [
+        { "value": "0", "label": "Fjord Twilight" },
+        { "value": "1", "label": "Big Sur Coast" },
+        { "value": "2", "label": "Iceland Aurora" },
+        { "value": "3", "label": "Deep Ocean" },
+        { "value": "4", "label": "Alpine Dawn" },
+        { "value": "5", "label": "Sahara Dunes" },
+        { "value": "6", "label": "Milky Way" },
+        { "value": "7", "label": "City Skyline" },
+        { "value": "8", "label": "Pine Forest" },
+        { "value": "9", "label": "Starry Sky" },
+        { "value": "10", "label": "Bengal Tiger" },
+        { "value": "11", "label": "Winter Road" },
+        { "value": "12", "label": "Yosemite Valley" },
+        { "value": "13", "label": "Mountain Peaks" },
+        { "value": "14", "label": "Tropical Shore" },
+        { "value": "15", "label": "Misty Highlands" },
+        { "value": "16", "label": "OLED Midnight" },
+        { "value": "17", "label": "Custom Upload" },
+        { "value": "18", "label": "Custom Direct Image" }
+      ],
+      "default": "0"
+    },
+    {
+      "key": "customWallpaperUrl",
+      "type": "text",
+      "label": "Custom Background URL",
+      "help": "Paste a direct image link (https://...) to use for the Custom Direct Image wallpaper.",
+      "placeholder": "https://example.com/wallpaper.jpg",
+      "maxLength": 500,
+      "default": ""
+    },
+    {
+      "key": "theme",
+      "type": "select",
+      "label": "Glass Style",
+      "help": "Overall Liquid Glass color theme across the launcher.",
+      "options": [
+        { "value": "liquid", "label": "Liquid Glass" },
+        { "value": "lava", "label": "Liquid Lava" },
+        { "value": "crystal", "label": "Crystal Clear" },
+        { "value": "aurora", "label": "Aurora Glass" },
+        { "value": "midnight", "label": "Midnight Indigo" },
+        { "value": "rose", "label": "Rose Quartz" },
+        { "value": "darkglass", "label": "Dark Glass" },
+        { "value": "oled", "label": "OLED Dark" }
+      ],
+      "default": "liquid"
+    },
+    {
+      "key": "iconStyle",
+      "type": "select",
+      "label": "Tile Type",
+      "help": "Visual style used for app and input tiles.",
+      "options": [
+        { "value": "branded", "label": "Curated" },
+        { "value": "clear", "label": "Clear Glass" },
+        { "value": "tinted", "label": "Theme Tint" },
+        { "value": "native", "label": "Native" }
+      ],
+      "default": "branded"
+    },
+    {
+      "key": "dockGlassLevel",
+      "type": "select",
+      "label": "Dock Chromatic Glass",
+      "help": "Refraction quality for the floating dock. Lower tiers improve FPS on older TVs.",
+      "options": [
+        { "value": "ultra", "label": "Ultra" },
+        { "value": "high", "label": "High" },
+        { "value": "lite", "label": "Lite" },
+        { "value": "off", "label": "Off" }
+      ],
+      "default": "high"
+    },
+    {
+      "key": "wallRotateMin",
+      "type": "select",
+      "label": "Auto-Rotate Wallpapers",
+      "help": "Automatically cycle through bundled wallpapers.",
+      "options": [
+        { "value": "0", "label": "Off" },
+        { "value": "5", "label": "Every 5 min" },
+        { "value": "10", "label": "Every 10 min" },
+        { "value": "15", "label": "Every 15 min" },
+        { "value": "30", "label": "Every 30 min" },
+        { "value": "60", "label": "Every 1 hr" }
+      ],
+      "default": "0"
+    },
+    {
+      "key": "haMode",
+      "type": "select",
+      "label": "Lights Placement",
+      "help": "Where your Home Assistant Control Bar entities appear in Glass TV.",
+      "options": [
+        { "value": "left", "label": "Top Left" },
+        { "value": "right", "label": "Top Right" },
+        { "value": "tiles", "label": "Home Tiles" },
+        { "value": "dock", "label": "Under-Dock Bar" },
+        { "value": "off", "label": "Hidden" }
+      ],
+      "default": "left"
+    },
+    {
+      "key": "metricsMode",
+      "type": "select",
+      "label": "TV Metrics Widget",
+      "help": "Show live CPU, RAM, Temperature, and Network stats on Home.",
+      "options": [
+        { "value": "off", "label": "Off" },
+        { "value": "bars", "label": "Full Bars" },
+        { "value": "compact", "label": "Compact" }
+      ],
+      "default": "off"
+    },
+    {
+      "key": "metricsPos",
+      "type": "select",
+      "label": "TV Metrics Position",
+      "options": [
+        { "value": "left", "label": "Left" },
+        { "value": "right", "label": "Right" }
+      ],
+      "default": "left"
+    },
+    {
+      "key": "startupTab",
+      "type": "select",
+      "label": "Startup Tab",
+      "options": [
+        { "value": "0", "label": "Home" },
+        { "value": "1", "label": "Apps" },
+        { "value": "2", "label": "Inputs" }
+      ],
+      "default": "0"
+    },
+    {
+      "key": "clockMode",
+      "type": "select",
+      "label": "Clock Format",
+      "options": [
+        { "value": "24h", "label": "24-hour" },
+        { "value": "12h", "label": "12-hour" },
+        { "value": "off", "label": "Off" }
+      ],
+      "default": "24h"
+    },
+    {
+      "key": "showDate",
+      "type": "toggle",
+      "label": "Show Date",
+      "default": true
+    },
+    {
+      "key": "showWeather",
+      "type": "toggle",
+      "label": "Show Weather",
+      "default": true
+    },
+    {
+      "key": "weatherSource",
+      "type": "select",
+      "label": "Weather Source",
+      "help": "Use Glasshouse's built-in weather or query Open-Meteo directly with a custom city.",
+      "options": [
+        { "value": "glasshouse", "label": "Glasshouse (TV Setting)" },
+        { "value": "open-meteo", "label": "Open-Meteo (Custom)" }
+      ],
+      "default": "glasshouse"
+    },
+    {
+      "key": "weatherCity",
+      "type": "text",
+      "label": "Open-Meteo City",
+      "help": "City name used when Weather Source is set to Open-Meteo.",
+      "placeholder": "Stockholm",
+      "maxLength": 80,
+      "default": ""
+    },
+    {
+      "key": "weatherUnit",
+      "type": "select",
+      "label": "Open-Meteo Temperature Unit",
+      "options": [
+        { "value": "auto", "label": "Auto (By Country)" },
+        { "value": "c", "label": "Celsius (°C)" },
+        { "value": "f", "label": "Fahrenheit (°F)" }
+      ],
+      "default": "auto"
+    },
+    {
+      "key": "hideAppNames",
+      "type": "toggle",
+      "label": "Hide App Names",
+      "default": false
+    },
+    {
+      "key": "hideUnusedInputs",
+      "type": "toggle",
+      "label": "Hide Unplugged Inputs",
+      "default": false
+    },
+    {
+      "key": "sounds",
+      "type": "toggle",
+      "label": "UI Sounds",
+      "default": true
+    },
+    {
+      "key": "showTips",
+      "type": "toggle",
+      "label": "Button Tips",
+      "default": false
+    },
+    {
+      "key": "nativeKeyboard",
+      "type": "toggle",
+      "label": "Native LG Keyboard",
+      "help": "Use LG's on-screen keyboard in Search instead of the built-in Glass keyboard.",
+      "default": false
+    },
+    {
+      "key": "animSpeed",
+      "type": "select",
+      "label": "Animation Speed",
+      "options": [
+        { "value": "normal", "label": "Normal" },
+        { "value": "fast", "label": "Fast" },
+        { "value": "instant", "label": "Instant" }
+      ],
+      "default": "normal"
+    },
+    {
+      "key": "scenicModeSec",
+      "type": "select",
+      "label": "Scenic Mode Auto-Enter",
+      "help": "Fade UI into the wallpaper when idle.",
+      "options": [
+        { "value": "0", "label": "Off" },
+        { "value": "30", "label": "30s" },
+        { "value": "60", "label": "1m" },
+        { "value": "180", "label": "3m" },
+        { "value": "300", "label": "5m" },
+        { "value": "600", "label": "10m" },
+        { "value": "900", "label": "15m" },
+        { "value": "1200", "label": "20m" },
+        { "value": "1800", "label": "30m" }
+      ],
+      "default": "300"
+    },
+    {
+      "key": "idleDimMin",
+      "type": "select",
+      "label": "Idle Dim",
+      "options": [
+        { "value": "0", "label": "Off" },
+        { "value": "5", "label": "5m" },
+        { "value": "10", "label": "10m" },
+        { "value": "15", "label": "15m" },
+        { "value": "30", "label": "30m" }
+      ],
+      "default": "10"
+    },
+    {
+      "key": "pixelShift",
+      "type": "toggle",
+      "label": "OLED Pixel Shift",
+      "default": true
+    },
+    {
+      "key": "jellyfinUrl",
+      "type": "text",
+      "label": "JELLYFIN SERVER URL — EXPERIMENTAL (CAN CAUSE SEVERE LAG)",
+      "help": "EXPERIMENTAL CAN CAUSE SEVERE LAG (expose API key at own risk) - Needs Litefin app installed. Enter your Jellyfin server URL (e.g. http://192.168.1.50:8096).",
+      "placeholder": "http://192.168.1.50:8096",
+      "maxLength": 200,
+      "default": ""
+    },
+    {
+      "key": "jellyfinApiKey",
+      "type": "text",
+      "label": "JELLYFIN API KEY — EXPERIMENTAL (EXPOSE AT OWN RISK)",
+      "help": "EXPERIMENTAL CAN CAUSE SEVERE LAG (expose API key at own risk) - Needs Litefin app installed. API key from Jellyfin Dashboard -> API Keys.",
+      "placeholder": "32-character API key",
+      "maxLength": 120,
+      "default": ""
+    },
+    {
+      "key": "jellyfinKeepShelf",
+      "type": "toggle",
+      "label": "Keep Top Shelf Recommendations Up",
+      "help": "Keep the Jellyfin Top Shelf suggestion and background visible on Home even when moving to other tiles. Clears when switching away from Home.",
+      "default": false
+    }
+  ]
+}
