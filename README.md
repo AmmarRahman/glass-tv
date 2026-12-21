@@ -4,6 +4,8 @@ Inspired by the idea of a simpler, all-in-one package based on tvOS, **Glass TV*
 
 Built for Chromium 38+ compatibility, it is designed to support virtually all webOS versions (webOS 3.x and up).
 
+> **Note (Maintenance Pause):** I don't have access to an LG webOS TV to test builds until **mid January 2027**, so PR merges and hardware-verified fixes are paused until then. Issues and PRs are still welcome, and experimental **pre-release versions** built virtually may be published in the meantime. See the pinned issue for details.
+
 ![Glass TV Home Screen](preview.png)
 
 ## What's Inside
