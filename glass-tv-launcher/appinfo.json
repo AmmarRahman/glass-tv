@@ -1,0 +1,8 @@
+{
+  "id": "com.custom.glasstv",
+  "version": "1.0.2",
+  "type": "web",
+  "main": "index.html",
+  "title": "Glass TV",
+  "vendor": "Martin"
+}
